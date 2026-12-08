@@ -27,4 +27,9 @@ En este laboratorio se implementó un circuito para obtener la envolvente de una
 ## Informe 5: Detección de activación por umbral con histéresis
 
 ### Resumen
-Proximamente
+Se comparó la envolvente de una señal electromiográfica de superficie reproducida mediante un ESP32 con una referencia de tensión para controlar la activación de un LED. Los niveles gráficos seleccionados fueron de 0,3705 V en reposo y 0,962 V durante la actividad muscular, obteniéndose una referencia calculada de 0,66625 V y una referencia ajustada experimentalmente de 0,661 V. En el comparador sin histéresis, la salida presentó conmutaciones repetidas cuando la envolvente osciló cerca del umbral. Al incorporar realimentación positiva, se observó una mayor estabilidad de la salida, con una banda de histéresis calculada de 0,286 V. 
+
+### Videos de las etapas B y C
+[Etapa B : Sin histéresis](https://drive.google.com/file/d/1uxz50s0nLo_UhP0L2eWIjI8aTiaZdR1H/view?usp=drive_link "Video demostrativo de la implementación de la Etapa C")
+
+[Etapa C : Con histéresis](https://drive.google.com/file/d/1Te4CtBxeeAnaGvLQjW5T3866tEtOCxeD/view?usp=drive_link "Video explicativo de la implementación de la Etapa C")
